@@ -1,0 +1,30 @@
+{
+  bookingid: 4675,
+  booking: {
+    firstname: 'testers talk cypress',
+    lastname: 'testers talk javascript',
+    totalprice: 1000,
+    depositpaid: true,
+    bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+    additionalneeds: 'grape'
+  }
+}
+========GET API call==========
+{
+  firstname: 'testers talk cypress',
+  lastname: 'testers talk javascript',
+  totalprice: 1000,
+  depositpaid: true,
+  bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+  additionalneeds: 'grape'
+}
+Token No is: 8479deb70ee0ad9
+==========PUT API call==========
+{
+  firstname: 'Specflow',
+  lastname: 'Selenium C#',
+  totalprice: 111,
+  depositpaid: true,
+  bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+  additionalneeds: 'super bowls'
+}

@@ -1,0 +1,11 @@
+{
+  bookingid: 4624,
+  booking: {
+    firstname: 'Neil',
+    lastname: 'Zieme',
+    totalprice: 1286,
+    depositpaid: true,
+    bookingdates: { checkin: '2025-11-27', checkout: '2025-12-02' },
+    additionalneeds: 'super bowls'
+  }
+}

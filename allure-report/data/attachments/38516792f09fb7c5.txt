@@ -1,0 +1,11 @@
+{
+  bookingid: 4676,
+  booking: {
+    firstname: 'May',
+    lastname: 'Wisoky',
+    totalprice: 1655,
+    depositpaid: true,
+    bookingdates: { checkin: '2025-11-27', checkout: '2025-12-02' },
+    additionalneeds: 'super bowls'
+  }
+}

@@ -1,0 +1,13 @@
+{
+  bookingid: 4573,
+  booking: {
+    firstname: 'testers talk cypress',
+    lastname: 'testers talk javascript',
+    totalprice: 1000,
+    depositpaid: true,
+    bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+    additionalneeds: 'grape'
+  }
+}
+============================
+[ { bookingid: 4573 }, { bookingid: 4574 }, { bookingid: 4567 } ]

@@ -1,0 +1,31 @@
+==POST API==
+{
+  bookingid: 4564,
+  booking: {
+    firstname: 'testers talk cypress',
+    lastname: 'testers talk javascript',
+    totalprice: 1000,
+    depositpaid: true,
+    bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+    additionalneeds: 'grape'
+  }
+}
+========GET API call==========
+{
+  firstname: 'testers talk cypress',
+  lastname: 'testers talk javascript',
+  totalprice: 1000,
+  depositpaid: true,
+  bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+  additionalneeds: 'grape'
+}
+Token No is: ba4a3e1f607615c
+==========PATCH API call==========
+{
+  firstname: 'Testers Talk',
+  lastname: 'testers talk javascript',
+  totalprice: 1000,
+  depositpaid: true,
+  bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+  additionalneeds: 'grape'
+}
